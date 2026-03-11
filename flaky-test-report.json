@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-03-11T00:16:45.286811",
+  "generated_at": "2026-03-11T01:14:26.667168",
   "project_path": "/Users/kevin/Downloads/se333-demo/my-spring-petclinic",
   "total_runs": 5,
   "run_summaries": [
     {
       "run": 1,
-      "passed": 57,
+      "passed": 75,
       "failed": 0
     },
     {
       "run": 2,
-      "passed": 57,
+      "passed": 75,
       "failed": 0
     },
     {
       "run": 3,
-      "passed": 57,
+      "passed": 75,
       "failed": 0
     },
     {
       "run": 4,
-      "passed": 57,
+      "passed": 75,
       "failed": 0
     },
     {
       "run": 5,
-      "passed": 57,
+      "passed": 75,
       "failed": 0
     }
   ],
   "flaky_test_count": 0,
-  "stable_test_count": 57,
+  "stable_test_count": 75,
   "flaky_tests": [],
   "stable_tests": [
     "org.springframework.samples.petclinic.owner.OwnerControllerTests.testProcessUpdateOwnerFormHasErrors",
@@ -47,15 +47,32 @@
     "org.springframework.samples.petclinic.owner.OwnerControllerTests.testProcessCreationFormHasErrors",
     "org.springframework.samples.petclinic.owner.OwnerControllerTests.testProcessUpdateOwnerFormUnchangedSuccess",
     "org.springframework.samples.petclinic.owner.PetControllerTests.testProcessCreationFormSuccess",
+    "org.springframework.samples.petclinic.owner.PetControllerTests.testProcessUpdateFormWithEmptyName",
     "org.springframework.samples.petclinic.owner.PetControllerTests.testProcessUpdateFormSuccess",
     "org.springframework.samples.petclinic.owner.PetControllerTests.testInitCreationForm",
     "org.springframework.samples.petclinic.owner.PetControllerTests$ProcessUpdateFormHasErrors.testProcessUpdateFormWithInvalidBirthDate",
     "org.springframework.samples.petclinic.owner.PetControllerTests$ProcessUpdateFormHasErrors.testProcessUpdateFormWithBlankName",
+    "org.springframework.samples.petclinic.owner.PetControllerTests$ProcessUpdateFormHasErrors.testProcessUpdateFormWithFutureBirthDate",
     "org.springframework.samples.petclinic.owner.PetControllerTests$ProcessCreationFormHasErrors.testProcessCreationFormWithBlankName",
     "org.springframework.samples.petclinic.owner.PetControllerTests$ProcessCreationFormHasErrors.testInitUpdateForm",
     "org.springframework.samples.petclinic.owner.PetControllerTests$ProcessCreationFormHasErrors.testProcessCreationFormWithMissingPetType",
+    "org.springframework.samples.petclinic.owner.PetControllerTests$ProcessCreationFormHasErrors.testProcessCreationFormWithEmptyName",
     "org.springframework.samples.petclinic.owner.PetControllerTests$ProcessCreationFormHasErrors.testProcessCreationFormWithDuplicateName",
     "org.springframework.samples.petclinic.owner.PetControllerTests$ProcessCreationFormHasErrors.testProcessCreationFormWithInvalidBirthDate",
+    "org.springframework.samples.petclinic.owner.PetControllerTests$UpdatePetDetailsTests.testUpdatePetDetailsSuccessful",
+    "org.springframework.samples.petclinic.owner.OwnerTests.testGetPetByNameNotFound",
+    "org.springframework.samples.petclinic.owner.OwnerTests.testAddExistingPetNotAdded",
+    "org.springframework.samples.petclinic.owner.OwnerTests.testGetPetByNameIncludeNew",
+    "org.springframework.samples.petclinic.owner.OwnerTests.testGetPetByNameCaseInsensitive",
+    "org.springframework.samples.petclinic.owner.OwnerTests.testGetPetByNameIgnoreNew",
+    "org.springframework.samples.petclinic.owner.OwnerTests.testAddNewPet",
+    "org.springframework.samples.petclinic.owner.OwnerTests.testGetPetByNameWithNullName",
+    "org.springframework.samples.petclinic.owner.OwnerTests.testGetPetByIdFound",
+    "org.springframework.samples.petclinic.owner.OwnerTests.testGetPetByIdNotFound",
+    "org.springframework.samples.petclinic.owner.OwnerTests.testGetPetByIdIgnoresNewPets",
+    "org.springframework.samples.petclinic.owner.OwnerTests.testGetMultiplePets",
+    "org.springframework.samples.petclinic.owner.OwnerTests.testGetPetByNameFound",
+    "org.springframework.samples.petclinic.owner.OwnerTests.testGetPetByIdOnlyFindsExisting",
     "org.springframework.samples.petclinic.vet.VetControllerTests.testShowVetListHtml",
     "org.springframework.samples.petclinic.vet.VetControllerTests.testShowResourcesVetList",
     "org.springframework.samples.petclinic.vet.VetTests.testSerialization",
@@ -85,6 +102,7 @@
     "org.springframework.samples.petclinic.owner.PetTypeFormatterTests.shouldThrowParseException",
     "org.springframework.samples.petclinic.owner.PetTypeFormatterTests.testPrint",
     "org.springframework.samples.petclinic.owner.PetTypeFormatterTests.shouldParse",
+    "org.springframework.samples.petclinic.owner.PetTypeFormatterTests.testPrintWithNullName",
     "org.springframework.samples.petclinic.MySqlIntegrationTests.testFindAll",
     "org.springframework.samples.petclinic.MySqlIntegrationTests.testOwnerDetails",
     "org.springframework.samples.petclinic.PetClinicIntegrationTests.testFindAll",
